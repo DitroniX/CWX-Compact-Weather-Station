@@ -113,7 +113,7 @@ Tags: BME280, ESP32C3, SFH2440, Home Automation, Humidity, IoT, Light, Pressure,
 Our STEM SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
