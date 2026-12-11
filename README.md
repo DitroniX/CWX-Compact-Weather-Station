@@ -1,7 +1,5 @@
 ## CWX v3 Compact IoT Weather Station 
 
-# New Version of CWX, due for release in late April 2026
-
 Powered by a single CR123 Lithium battery, or external DC power, this NEW CWX-3-BME280 Board is a Compact Weather Station for IoT Home Automation, providing:
 
  - Barometric Pressure
