@@ -30,13 +30,6 @@ Compare the New CO2 Air Quality and Compact Weather Monitor SDK
  - Ambient Light Sensor
  - On-Board 32.768 kHz XTAL for Real Time Clock
 
-**Purchase**
-
-![Display-Type-B](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX.net%20STEM%20IoT%20eBay.jpg?raw=true)
-
-Our SDK boards and accessories are available from our online shops on [eBay](https://www.ebay.co.uk/sch/i.html?LH_TitleDesc=1&LH_BIN=1&LH_ItemCondition=1000&_fss=1&_saslop=1&_sasl=ditronixuk&LH_SpecificSeller=1&_dmd=2&_ipg=240) and [Amazon](https://www.amazon.co.uk/s?k=ditronix)
-
-
 **CWX3 Features**
 
 Based on the new Espressif ESP32C3 Mini, which has both Wi-Fi and BT, the CWX3 SDK board is provided with onboard Battery Holder or External DC Input.
