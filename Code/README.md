@@ -1,3 +1,14 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [Archived](Archived/) | PlatformIO project files and examples (22 entry files). |
+| [Arduino](Arduino/) | Arduino sketches (8 entry files). |
+<!-- /ditronix-code-index -->
+
 **CWX ESP8266 and ESP32-C3 Compact Weather Station**
 
 ------------
@@ -61,4 +72,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
