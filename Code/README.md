@@ -3,10 +3,17 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Getting started
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Archived](Archived/) | PlatformIO project files and examples (22 entry files). |
-| [Arduino](Arduino/) | Arduino sketches (8 entry files). |
+| [Arduino](Arduino/) | Standalone Arduino sketches. Open a sketch from its own folder and follow its board and library settings. |
+
+### Firmware and reference
+
+| Example or folder | What it provides |
+| --- | --- |
+| [Archived](Archived/) | Earlier examples for the named board revision. Match the hardware before flashing. |
 <!-- /ditronix-code-index -->
 
 **CWX ESP8266 and ESP32-C3 Compact Weather Station**

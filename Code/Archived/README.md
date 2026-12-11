@@ -6,10 +6,12 @@ PlatformIO project files and examples for this repository.
 
 These examples are organised by hardware revision. Match the board and revision to the example’s setup and flashing instructions before use.
 
-| Folder | Contents |
+### Firmware and reference
+
+| Example or folder | What it provides |
 | --- | --- |
-| [CWX1](CWX1/) | Arduino sketches (3 entry files). |
-| [CWX2](CWX2/) | Arduino sketches (11 entry files). |
-| [CWX3](CWX3/) | PlatformIO project files and examples (8 entry files). |
+| [CWX1](CWX1/) | Earlier examples for the named board revision. Match the hardware before flashing. |
+| [CWX2](CWX2/) | Earlier examples for the named board revision. Match the hardware before flashing. |
+| [CWX3](CWX3/) | Earlier examples for the named board revision. Match the hardware before flashing. |
 
 [All code examples](../)
