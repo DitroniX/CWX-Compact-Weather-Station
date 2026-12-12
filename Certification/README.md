@@ -1,9 +1,55 @@
+# CWX Compact Weather Station certification documents
+
+<!-- ditronix-resource-guide -->
+
+Certification and compliance reference documents. Each PDF identifies the equipment and scope it covers.
+
+[CWX Compact Weather Station documentation](https://ditronix.github.io/projects/cwx/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
+
+## Europe (CE)
+
+- [ESP-12F CE](ESP-12F_CE.pdf)
+- [ESP-12S CE](ESP-12S_CE.pdf)
+
+## United States (FCC)
+
+- [ESP-12F FCC](ESP-12F_FCC.pdf)
+- [ESP-12S FCC](ESP-12S_FCC.pdf)
+
+## Canada (IC / ISED)
+
+- [ESP-12F IC](ESP-12F_IC.pdf)
+
+## Other regional documents
+
+- [ESP-12F SRRC](ESP-12F%20SRRC.pdf)
+- [ESP-12S SRRC](ESP-12S_SRRC.pdf)
+
+## Other certification PDFs
+
+- [19AC095LP 深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3](19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
+- [\[ESP-12F\] 필증](%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [Certificado de Homologação Anatel ESP-12F](Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [ESP-12F RoHS Declarations](ESP-12F_RoHS_Declarations.pdf)
+- [ESP8266EX Alibaba Cloud IoT Technical Certification](ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
+- [SHEB32 JP Cert](SHEB32_JP_Cert.pdf)
+
+## Other reference files
+
+- [ESP12 CE Certificate](ESP12%20CE%20Certificate.jpg)
+- [ESP12S CE Certificate](ESP12S%20CE%20Certificate.png)
+- [ESP12S FCC Certificate](ESP12S%20FCC%20Certificate.png)
+- [ESP8266 FCC Certificate](ESP8266%20FCC%20Certificate.jpg)
+- [ESP8266 TCB Certificate](ESP8266%20TCB%20Certificate.jpg)
+
+## Repository notes
+
 **Certification Documentation - External**
 
 These Certification Documents pertain to the related Manufacturer MCU, covering Wireless RF Testing.
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -19,26 +65,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · CWX Compact Weather Station

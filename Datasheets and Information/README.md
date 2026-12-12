@@ -1,3 +1,60 @@
+# CWX Compact Weather Station datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[CWX Compact Weather Station documentation](https://ditronix.github.io/projects/cwx/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [CWX3 ESP32C3 SDK v1.2409.101P Schematic](CWX3%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [Ai-Thinker ESP-12S Datasheet](Ai-Thinker%20ESP-12S%20Datasheet.pdf)
+- [BME280 DS001-10 Datasheet](BME280_DS001-10%20Datasheet.pdf)
+- [CH340 USB UART Interface Datasheet](CH340%20USB%20UART%20Interface%20Datasheet.PDF)
+- [CWX3 ESP32‐C3 Pin Mapping](CWX3%20ESP32%E2%80%90C3%20Pin%20Mapping.pdf)
+- [MCP1703A Datasheet](MCP1703A%20Datasheet.pdf)
+- [NLAST4599-D Digital Switch Datasheet](NLAST4599-D%20Digital%20Switch%20Datasheet.PDF)
+- [SFH 2440 L Datasheet](SFH%202440%20L%20Datasheet.pdf)
+
+## Board graphics and illustrations
+
+- [CWX-1 12S SDK 2202-104 PCB Cutout](CWX-1%2012S%20SDK%202202-104%20PCB%20Cutout.jpg)
+- [CWX-1 12S SDK 2202-104 PCB Populated Options](CWX-1%2012S%20SDK%202202-104%20PCB%20Populated%20Options.jpg)
+- [CWX-1 12S SDK Programming](CWX-1%2012S%20SDK%20Programming.jpg)
+- [CWX-1 12S SDK With 3D Printed Enclosure](CWX-1%2012S%20SDK%20With%203D%20Printed%20Enclosure.jpg)
+- [CWX-1 IoT STEM SDK Kit](CWX-1%20IoT%20STEM%20SDK%20Kit.jpg)
+- [CWX-1 IoT STEM SDK PCB](CWX-1%20IoT%20STEM%20SDK%20PCB.jpg)
+- [CWX-1 IoT STEM SDK](CWX-1%20IoT%20STEM%20SDK.jpg)
+- [CWX-1 Mock with enclosure PCB](CWX-1%20Mock%20with%20enclosure%20PCB.jpg)
+- [CWX-1 SDK 2204-106 Components](CWX-1%20SDK%202204-106%20Components.png)
+- [CWX-1 SDK 2204-106 Schematic](CWX-1%20SDK%202204-106%20Schematic.png)
+- [CWX-1-BME280 Assembed](CWX-1-BME280%20Assembed.jpg)
+- [CWX-1-BME280 Rear](CWX-1-BME280%20Rear.jpg)
+- [CWX-2 2212-202 PCB with BME280](CWX-2%202212-202%20PCB%20with%20BME280.jpg)
+- [CWX-2 ESP8266 BME280 Board 2211-201 PCB Components](CWX-2%20ESP8266%20BME280%20Board%202211-201%20PCB%20Components.png)
+- [CWX-2 ESP8266 BME280 Board 2212-202 Battery USB](CWX-2%20ESP8266%20BME280%20Board%202212-202%20Battery%20USB.jpg)
+- [CWX-2 ESP8266 BME280 Board 2212-202 Schematic](CWX-2%20ESP8266%20BME280%20Board%202212-202%20Schematic.png)
+- [CWX3 ESP32C3 SDK v1.2409.101 3D PCA](CWX3%20ESP32C3%20SDK%20v1.2409.101%203D%20PCA.png)
+- [CWX3 ESP32C3 SDK v1.2409.101P Schematic](CWX3%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.png)
+- [CWX3 ESP32C3-1 SDK Board](CWX3%20ESP32C3-1%20SDK%20Board.jpg)
+- [CWX3 ESP32C3-1 SDK Holder OLED Example](CWX3%20ESP32C3-1%20SDK%20Holder%20OLED%20Example.jpg)
+- [CWX3 ESP32C3-1 SDK Kit](CWX3%20ESP32C3-1%20SDK%20Kit.jpg)
+- [CWX3 ESP32‐C3 Pin Mapping](CWX3%20ESP32%E2%80%90C3%20Pin%20Mapping.png)
+- [DitroniX.net CWX Weather Monitor Features](DitroniX.net%20CWX%20Weather%20Monitor%20Features.png)
+- [DitroniX.net CWX Weather Monitor Overview](DitroniX.net%20CWX%20Weather%20Monitor%20Overview.png)
+- [DitroniX.net STEM IoT eBay](DitroniX.net%20STEM%20IoT%20eBay.jpg)
+- [Sensors BME280 v BMP280](Sensors%20BME280%20v%20BMP280.png)
+
+## Other documents and files
+
+- [Thumbs](Thumbs.db)
+
+## Repository notes
+
 **CWX ESP8266 Compact Weather Station**
 
 ------------
@@ -7,7 +64,7 @@ This folder contains applicable datasheets and CWX design information.
 
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -23,26 +80,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · CWX Compact Weather Station
