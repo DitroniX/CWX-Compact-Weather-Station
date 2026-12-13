@@ -44,6 +44,12 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP12S FCC Certificate](ESP12S%20FCC%20Certificate.png)
 - [ESP8266 FCC Certificate](ESP8266%20FCC%20Certificate.jpg)
 
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP8266 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp8266/development_stage/rf_test_guide/rf_test_guide.html)
+
 ## Other certification PDFs
 
 - [\[ESP-12F\] 필증](%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
