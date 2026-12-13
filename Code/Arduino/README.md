@@ -4,7 +4,7 @@ Arduino sketches for this repository.
 
 ## Example index
 
-Open the selected sketch from its own folder in Arduino IDE. Use the board, libraries and serial settings specified in the sketch or its own README, then select the board and port before uploading.
+**Arduino IDE board** · Select **ESP32C6 Dev Module** under **Tools → Board → ESP32 Arduino**. Open the example sketch and select the connected port.
 
 ### Metering and calibration
 
