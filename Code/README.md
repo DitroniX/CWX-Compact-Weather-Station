@@ -85,3 +85,6 @@ Code/
 ├── Arduino/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/CWX-Compact-Weather-Station/wiki/Board-Devices-and-Functions)
