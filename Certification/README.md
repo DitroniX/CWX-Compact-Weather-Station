@@ -34,7 +34,7 @@ These reports cover the named radio modules and the tests identified in each rep
 ### Other certification PDFs module reports
 
 - [19AC095LP 深圳市安信可 (電信管制射頻器材型式認證證明)(Ver.04) r3](19AC095LP_%E6%B7%B1%E5%9C%B3%E5%B8%82%E5%AE%89%E4%BF%A1%E5%8F%AF%20%28%E9%9B%BB%E4%BF%A1%E7%AE%A1%E5%88%B6%E5%B0%84%E9%A0%BB%E5%99%A8%E6%9D%90%E5%9E%8B%E5%BC%8F%E8%AA%8D%E8%AD%89%E8%AD%89%E6%98%8E%29%28Ver.04%29%20r3.pdf)
-- [Certificado de Homologação Anatel ESP-12F](Certificado%20de%20Homologa%C3%A7%C3%A3o%20Anatel%20ESP-12F.pdf)
+- [Certificado de Homologação Anatel ESP-12F](Certificado%20de%20Homologacao%20Anatel%20ESP-12F.pdf)
 - [SHEB32 JP Cert](SHEB32_JP_Cert.pdf)
 
 ### Other reference files module reports
@@ -52,7 +52,7 @@ These reports cover the named radio modules and the tests identified in each rep
 
 ## Other certification PDFs
 
-- [\[ESP-12F\] 필증](%5BESP-12F%5D_%ED%95%84%EC%A6%9D.pdf)
+- [\[ESP-12F\] 필증](ESP-12F_Certification.pdf)
 - [ESP-12F RoHS Declarations](ESP-12F_RoHS_Declarations.pdf)
 - [ESP8266EX Alibaba Cloud IoT Technical Certification](ESP8266EX%20Alibaba%20Cloud%20IoT%20Technical%20Certification.pdf)
 
