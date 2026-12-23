@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **CWX Compact Weather Stati
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/cwx/) · [FAQ](https://docs.ditronix.net/projects/cwx/FAQ) · [Board devices](https://docs.ditronix.net/projects/cwx/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/CWX-Compact-Weather-Station/discussions)
+[Project overview](https://docs.ditronix.net/projects/cwx/) · [FAQ](https://docs.ditronix.net/projects/cwx/FAQ) · [Board devices](https://docs.ditronix.net/projects/cwx/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/cwx/Updates) · [Discussions](https://github.com/DitroniX/CWX-Compact-Weather-Station/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Getting started
