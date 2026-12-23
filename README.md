@@ -1,12 +1,30 @@
-## CWX v3 Compact IoT Weather Station 
+# CWX v3 Compact IoT Weather Station
 
-Powered by a single CR123 Lithium battery, or external DC power, this NEW CWX-3-BME280 Board is a Compact Weather Station for IoT Home Automation, providing:
+<!-- ditronix-project-overview -->
+CWX combines environmental sensing and an ESP32-C3 for compact weather and home-automation monitoring.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/cwx/) · [Code docs](https://docs.ditronix.net/code/CWX-Compact-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/cwx/FAQ) · [Board devices](https://docs.ditronix.net/projects/cwx/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/cwx/Updates) · [Discussions](https://github.com/DitroniX/CWX-Compact-Weather-Station/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Measurements | BME280 temperature, humidity and barometric pressure. |
+| Additional sensing | Ambient light sensing and a OneWire interface. |
+| Controller | ESP32-C3 with Wi-Fi and Bluetooth. |
+| Power | CR123 battery or external DC, as documented for the board revision. |
+| Expansion | I²C display and peripheral connections. |
+<!-- /ditronix-project-at-a-glance -->
+
+Powered by a single CR123 Lithium battery, or external DC power, this NEW CWX-3-BME280 Board is a Compact Weather Station for IoT Home Automation, providing:
+
+
 
 - Barometric Pressure
  - Ambient Temperature
